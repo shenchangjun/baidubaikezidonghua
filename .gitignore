@@ -7,3 +7,5 @@ screenshots/
 screenshots_*/
 chromedriver.exe
 .claude/
+analysis.txt
+screenshot_git.py
